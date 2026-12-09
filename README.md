@@ -44,6 +44,10 @@ Backtesting & evaluation
 Daily predictions
 ```
 
+## Screenshots
+### Daily predictions
+[Daily_predictions](screenshots/Skärmbild 2026-12-09 132221.png)
+
 ## Modelling approach
 
 The core model uses a Negative Binomial distribution to account for the dispersion commonly observed in football scores. Expected home and away goals are derived from league context and team-strength estimates, then converted into match and totals probabilities.
