@@ -46,7 +46,7 @@ Daily predictions
 
 ## Screenshots
 ### Daily predictions
-[Daily_predictions](screenshots/Skärmbild 2026-12-09 132221.png)
+![Daily predictions](screenshots/Skärmbild%202026-12-09%20132221.png)
 
 ## Modelling approach
 
